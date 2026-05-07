@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "name": "Google News - LATAM pre-seed seed startups",
+      "url": "https://news.google.com/rss/search?q=%28startup%20OR%20fintech%20OR%20SaaS%20OR%20AI%29%20%28%22pre-seed%22%20OR%20seed%20OR%20accelerator%20OR%20%22demo%20day%22%29%20%28Mexico%20OR%20Colombia%20OR%20Chile%20OR%20Argentina%20OR%20Peru%20OR%20Uruguay%29&hl=es-419&gl=US&ceid=US:es-419",
+      "kind": "rss"
+    },
+    {
+      "name": "Google News - Spanish LATAM fundraising",
+      "url": "https://news.google.com/rss/search?q=%28levanta%20OR%20raised%20OR%20raises%20OR%20financiacion%20OR%20ronda%29%20%28startup%20OR%20fintech%20OR%20SaaS%20OR%20tecnologia%29%20%28Mexico%20OR%20Colombia%20OR%20Chile%20OR%20Argentina%20OR%20Peru%20OR%20Ecuador%20OR%20Costa%20Rica%29&hl=es-419&gl=US&ceid=US:es-419",
+      "kind": "rss"
+    },
+    {
+      "name": "Google News - Accelerators Spanish LATAM",
+      "url": "https://news.google.com/rss/search?q=%28aceleradora%20OR%20accelerator%20OR%20%22demo%20day%22%29%20%28startup%20OR%20startups%29%20%28Mexico%20OR%20Colombia%20OR%20Chile%20OR%20Argentina%20OR%20Peru%20OR%20Uruguay%29&hl=es-419&gl=US&ceid=US:es-419",
+      "kind": "rss"
+    },
+    {
+      "name": "LatamList",
+      "url": "https://latamlist.com/feed/",
+      "kind": "rss"
+    },
+    {
+      "name": "Startups Latam",
+      "url": "https://startupslatam.com/feed/",
+      "kind": "rss"
+    }
+  ]
+}

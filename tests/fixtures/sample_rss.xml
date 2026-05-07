@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample</title>
+    <item>
+      <title>Aurora Pay raises $1.2M pre-seed round in Mexico</title>
+      <link>https://example.com/aurora-pay</link>
+      <description>Mexican fintech startup Aurora Pay builds API software for B2B payments.</description>
+      <pubDate>Mon, 20 Apr 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>CloudWalk raises $1.1B in Brazil</title>
+      <link>https://example.com/cloudwalk</link>
+      <description>Brazilian fintech company closes large later-stage financing.</description>
+      <pubDate>Mon, 20 Apr 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
